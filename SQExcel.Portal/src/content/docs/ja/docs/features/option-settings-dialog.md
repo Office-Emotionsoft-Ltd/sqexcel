@@ -98,7 +98,7 @@ SQExcelは所定のフォルダにログを記録する。
 
 IO操作画面のメニュー「ツール → オプション」から開くオプション設定画面では、IO操作画面や入力シート操作全般に関わる設定をここで一括管理します。設定はモーダルダイアログで、「OK」でコミット、「キャンセル」で破棄されます。
 
-<div class="medium-scale-img75">
+<div class="medium-scale-img75"  style="padding-left:20pt" >
 
    ![IO操作画面から開くオプション設定ダイアログ](../images/option-settings-dialog/OSD002_OptonSettingsOnIOOperationForm.jpg)
 
@@ -106,7 +106,7 @@ IO操作画面のメニュー「ツール → オプション」から開くオ�
 
 ### ノード・パネルの色設定
 
-<div class="screen-area-table">
+<div class="screen-area-table"  >
 
 | No. | 設定項目（ダイアログの表示ラベル） | 対象 |
 |---|---|---|
@@ -115,7 +115,12 @@ IO操作画面のメニュー「ツール → オプション」から開くオ�
 | ③ | IO操作画面中央のグリッドでテーブルが「選択済み」になっている時のフォントカラー | 候補テーブルグリッドで選択済み（読み込み・書き込み対象）になっているテーブル行の文字色 |
 </div>
 
+<div class="medium-scale-img95"  style="padding-left:20pt" >
+
    ![オプション設定によるIO操作画面外観の設定](../images/option-settings-dialog/OSD003_OptonSettingsForIOOperationFormAppearnce.jpg)
+
+</div>
+
 
 :::tip[設定はOK後すぐに反映されます]
 色を変更してOKをクリックすると、開いたままのIO操作画面上でも即座に再描画され、ダイアログを開き直す必要はありません。
@@ -124,17 +129,40 @@ IO操作画面のメニュー「ツール → オプション」から開くオ�
 ### 入力シート操作オプションのリセット
 
 [入力シート作成](/ja/docs/features/io-operations/input-sheet-builder-dialog/)・[データ取り込み](/ja/docs/features/io-operations/data-import-dialog/)・[データ出力](/ja/docs/features/io-operations/data-export-dialog/) の各ダイアログのオプション（SQL種類、スタイル、インデント等）は、次回ダイアログ表示時に前回設定を自動的に復元します。このセクションでは、それらをアプリ既定値にリセットできます。
+<div class="medium-scale-img90" style="padding-left:20pt" >
+
+   ![オプション設定による入力シート操作オプションのリセット](../images/option-settings-dialog/OSD004_OptonSettingsForResetInputsheetOperation.jpg)
+
+</div>
 
 - チェックボックスは、対応するオプションが「既定値と異なる（一度でも変更されたことがある）」場合のみ活性化されます。空の場合は操作不要です。
 - OKをクリックすると、チェックしたオプション種別のみが既定値にリセットされる旨の確認アラートが表示され、確認後にリセットが実行されます。
+- リセットの対象に、次の「DBコメントの扱い」の各オプションと「入力シート命名規則の設定」は含まれません。
 
-   ![オプション設定による入力シート操作オプションのリセット](../images/option-settings-dialog/OSD004_OptonSettingsForResetInputsheetOperation.jpg)
+### DBコメントの扱い（入力シート作成の既定値）
+
+入力シート作成ダイアログの「DBコメントの扱い」と同じ3項目（DBコメントを出力するか、テーブル・項目それぞれを「論理名」「説明・コメント」のどちらで扱うか）を設定します。
+
+<div class="medium-scale-img90" style="padding-left:20pt" >
+
+   ![オプション設定によるDBコメントの扱いの設定](../images/option-settings-dialog/OSD005_OptonSettingsForDbCommentUsage.jpg)
+
+</div>
+
+- 入力シート作成ダイアログには前回の値が表示されます。ここで変更すると、その値に置き換わります。
+- データ出力の簡易出力でも、この設定を使います。
+- テーブルのDBコメントを「説明・コメント」にすると、IO操作画面のテーブル論理名は表示されません。
+
 
 ### 入力シート命名規則の設定
 
 [入力シート作成ダイアログ](/ja/docs/features/io-operations/input-sheet-builder-dialog/) が既定で提案するファイル名の規則を、トークンの組み合わせで設定できます。
 
-   ![オプション設定による入力シート命名規則の設定](../images/option-settings-dialog/OSD005_OptonSettingsForInputsheetName.jpg)
+<div class="medium-scale-img90" style="padding-left:20pt" >
+
+   ![オプション設定による入力シート命名規則の設定](../images/option-settings-dialog/OSD006_OptonSettingsForInputsheetName.jpg)
+
+</div>
 
 - 3つのスロットにはそれぞれ「なし」「アプリDB名」「DB種類名」「テーブルグループ名」のいずれかを選択し、`_` で連結します
 - 自由入力のサフィックス（既定値：`-InputSheet`。空欄も可）

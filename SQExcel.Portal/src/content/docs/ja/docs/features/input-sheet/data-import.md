@@ -534,5 +534,6 @@ END;
 
 </div>
 
+※主キー項目は、UPDATE／UPSERT／DELETE では小数や `TRUE` などを受け付けません（丸めたり置き換えたりすると、別の行が対象になるためです）。詳しくは [主キーの値が正しくない行](/ja/docs/features/io-operations/data-import-dialog/#主キーの値が正しくない行) を参照してください。
 
 ※エラーになった行のメッセージの内容については、[データ取り込みダイアログの「エラーメッセージの内容」セクション](/ja/docs/features/io-operations/data-import-dialog/#エラーメッセージの内容) を参照してください。

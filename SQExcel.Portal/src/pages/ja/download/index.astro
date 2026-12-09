@@ -15,8 +15,12 @@ const releaseNotesHref = latest
 // releases-dataブランチ（Velopack配布物）は本番リポジトリにのみpushされるため、
 // プレビュー環境には/releases/フォルダ自体が存在しない。相対パスにするとプレビュー上で404になるため、
 // 実ファイルが常に存在する本番の絶対URLを固定で指定する（ご指示のとおり）
+// 本番環境SQExcelダウンロードURL
+// const downloadHref =
+//   "https://office-emotionsoft-ltd.github.io/sqexcel/releases/Emotionsoft.East.SQExcel-win-Setup.exe";
+// 直前ローカル環境テスト用SQExcelダウンロードURL
 const downloadHref =
-  "https://office-emotionsoft-ltd.github.io/sqexcel/releases/Emotionsoft.East.SQExcel-win-Setup.exe";
+  "http://localhost/SQExcel_Release/Emotionsoft.East.SQExcel-win-Setup.exe";
 ---
 
 <LpLayout
@@ -28,23 +32,21 @@ const downloadHref =
     <div class="lp-download-card">
       <h1>SQExcelをダウンロード</h1>
 
-      {
-        latest && (
-          <div class="lp-download-notes">
-            <p class="lp-download-notes-heading">
-              リリースノート v{getDisplayVersion(latest)}
-            </p>
-            <p class="lp-download-notes-summary">{latest.data.summary}</p>
-            <a
-              class="lp-download-notes-link"
-              href={releaseNotesHref}
-              target="_blank"
-            >
-              詳しくはこちら →
-            </a>
-          </div>
-        )
-      }
+      {latest && (
+        <div class="lp-download-notes">
+          <p class="lp-download-notes-heading">
+            リリースノート v{getDisplayVersion(latest)}
+          </p>
+          <p class="lp-download-notes-summary">{latest.data.summary}</p>
+          <a
+            class="lp-download-notes-link"
+            href={releaseNotesHref}
+            target="_blank"
+          >
+            詳しくはこちら →
+          </a>
+        </div>
+      )}
 
       <DownloadButton href={downloadHref} />
     </div>

@@ -958,28 +958,28 @@
   text-align: left;
 }
 
-/* 3列目 (30%) */
+/* 3列目 (15%) */
 .six-column-table-222222x th:nth-child(3),
 .six-column-table-222222x td:nth-child(3) {
-  width: 30%;
+  width: 15%;
   text-align: left;
 }
 
-/* 4列目 (40%) */
+/* 4列目 (15%) */
 .six-column-table-222222x th:nth-child(4),
 .six-column-table-222222x td:nth-child(4) {
   width: 15%;
   text-align: left;
 }
 
-/* 5列目 (10%) */
+/* 5列目 (15%) */
 .six-column-table-222222x th:nth-child(5),
 .six-column-table-222222x td:nth-child(5) {
   width: 15%;
   text-align: left;
 }
 
-/* 6列目 (20%) */
+/* 6列目 (25%) */
 .six-column-table-222222x th:nth-child(6),
 .six-column-table-222222x td:nth-child(6) {
   width: 25%;

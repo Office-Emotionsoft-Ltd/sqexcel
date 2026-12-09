@@ -30,7 +30,7 @@ SQExcelはインターネット上のSQExcelポータルサイトからダウン
    ![ダウンロード履歴ダイアログに表示されるインストーラ](./images/installation/IST004_DLHistoryDialog.jpg)
 
 5. 表示されたEmotionsoft.East.SQExcel-win-Setup.exeをクリックするとインストールが開始されます。<br/>
-※もしPCにMicrosoft .NET 8がインストールされていない場合(Windows10端末にインストールする場合等)には、直後に.NETのインストールが自動的に実行されます。
+※PCに Microsoft .NET 10 デスクトップ ランタイム（x64）がインストールされていない場合には、直後に.NETのインストールが自動的に実行されます。
 
    <div class="medium-scale-error-msg-img">
 
